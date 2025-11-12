@@ -1,0 +1,6 @@
+feedparser
+langdetect
+transformers
+torch
+pandas
+openpyxl
