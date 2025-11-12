@@ -1,0 +1,1 @@
+Aquesta es una ferramente a l'anailisi y classificacio de noticies per tema y tendencia de mijos concrets.
